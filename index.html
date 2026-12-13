@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Capy Games — 独立 Web 小游戏合集</title>
+    <meta
+      name="description"
+      content="Capy Games 独立小游戏入口：大富翁电子银行、3D 俯视坦克大战等 Web 小游戏，打开浏览器即玩，无需下载与登录。"
+    />
+    <meta property="og:title" content="Capy Games — 独立 Web 小游戏合集" />
+    <meta
+      property="og:description"
+      content="无需下载安装、无需注册登录，PC 与手机浏览器即开即玩的小游戏游乐场。"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://games.capytrade.win" />
+    <meta name="theme-color" content="#090d16" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="./" aria-label="Capy Games 首页">
+          <img class="brand-icon" src="./favicon.svg" alt="" width="34" height="34" />
+          <div class="brand-text">
+            <span class="brand-name">CAPY GAMES</span>
+            <span class="brand-domain">games.capytrade.win</span>
+          </div>
+        </a>
+
+        <div class="topbar-right">
+          <span class="live-pill">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span id="game-count-label">2 款在线</span>
+          </span>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-kicker">INDIE WEB ARCADE</div>
+          <h1 class="hero-title">
+            打开浏览器，<span class="hero-gradient">随时开玩</span>
+          </h1>
+          <p class="hero-desc">
+            这里收录了我做的各类 Web 小游戏与桌游联机工具。无需下载、无需注册，电脑和手机点开就能直接开局。
+          </p>
+
+          <div class="hero-features" aria-label="平台特点">
+            <span class="feature-chip">
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M11 2L4 11h5l-1 7 8-10h-5l0-6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+              </svg>
+              打开即玩
+            </span>
+            <span class="feature-chip">
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <rect x="3" y="4" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.6"/>
+                <path d="M7 17h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+              PC / 手机跨端
+            </span>
+            <span class="feature-chip">
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <circle cx="7" cy="7.5" r="2.5" stroke="currentColor" stroke-width="1.6"/>
+                <circle cx="13.5" cy="8.5" r="2" stroke="currentColor" stroke-width="1.6"/>
+                <path d="M2.5 16c.5-2.6 2.2-4 4.5-4s4 1.4 4.5 4M11.5 15.5c.4-1.7 1.6-2.7 3.2-2.7 1.3 0 2.3.7 2.8 2.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+              好友实时联机
+            </span>
+          </div>
+        </section>
+
+        <section class="catalog" aria-labelledby="catalog-heading">
+          <div class="catalog-header">
+            <h2 id="catalog-heading" class="catalog-title">游戏列表</h2>
+            <div id="filter-bar" class="filter-bar" role="tablist" aria-label="按类型筛选游戏"></div>
+          </div>
+
+          <div id="games-grid" class="games-grid"></div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="footer-left">
+          <span>© <span id="year"></span> Capy Games</span>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <span>Powered by Cloudflare</span>
+        </div>
+        <div class="footer-links">
+          <a href="https://monopoly.capytrade.win" target="_blank" rel="noopener noreferrer">Monopoly</a>
+          <a href="https://tankbattle.capytrade.win" target="_blank" rel="noopener noreferrer">Tank Battle</a>
+          <a href="https://github.com/neo693/games" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </footer>
+    </div>
+
+    <script src="./games.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
