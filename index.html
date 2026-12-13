@@ -41,6 +41,10 @@
         </a>
 
         <div class="topbar-right">
+          <div class="lang-switch" role="group" aria-label="Language / 语言切换">
+            <button type="button" class="lang-btn" data-lang="zh" aria-pressed="true">中文</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
           <span class="live-pill">
             <span class="live-dot" aria-hidden="true"></span>
             <span id="game-count-label">2 款在线</span>
@@ -51,26 +55,26 @@
       <main>
         <section class="hero">
           <div class="hero-kicker">INDIE WEB ARCADE</div>
-          <h1 class="hero-title">
+          <h1 class="hero-title" id="hero-title">
             打开浏览器，<span class="hero-gradient">随时开玩</span>
           </h1>
-          <p class="hero-desc">
+          <p class="hero-desc" data-i18n="heroDesc">
             这里收录了我做的各类 Web 小游戏与桌游联机工具。无需下载、无需注册，电脑和手机点开就能直接开局。
           </p>
 
-          <div class="hero-features" aria-label="平台特点">
+          <div class="hero-features" aria-label="Features">
             <span class="feature-chip">
               <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
                 <path d="M11 2L4 11h5l-1 7 8-10h-5l0-6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
               </svg>
-              打开即玩
+              <span data-i18n="featInstant">打开即玩</span>
             </span>
             <span class="feature-chip">
               <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
                 <rect x="3" y="4" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.6"/>
                 <path d="M7 17h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
               </svg>
-              PC / 手机跨端
+              <span data-i18n="featCross">PC / 手机跨端</span>
             </span>
             <span class="feature-chip">
               <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
@@ -78,15 +82,15 @@
                 <circle cx="13.5" cy="8.5" r="2" stroke="currentColor" stroke-width="1.6"/>
                 <path d="M2.5 16c.5-2.6 2.2-4 4.5-4s4 1.4 4.5 4M11.5 15.5c.4-1.7 1.6-2.7 3.2-2.7 1.3 0 2.3.7 2.8 2.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
               </svg>
-              好友实时联机
+              <span data-i18n="featOnline">好友实时联机</span>
             </span>
           </div>
         </section>
 
         <section class="catalog" aria-labelledby="catalog-heading">
           <div class="catalog-header">
-            <h2 id="catalog-heading" class="catalog-title">游戏列表</h2>
-            <div id="filter-bar" class="filter-bar" role="tablist" aria-label="按类型筛选游戏"></div>
+            <h2 id="catalog-heading" class="catalog-title" data-i18n="catalogTitle">游戏列表</h2>
+            <div id="filter-bar" class="filter-bar" role="tablist" aria-label="Filter games"></div>
           </div>
 
           <div id="games-grid" class="games-grid"></div>
