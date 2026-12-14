@@ -132,6 +132,7 @@ body {
   display: flex;
   align-items: center;
   gap: 10px;
+  flex-shrink: 0;
 }
 
 .lang-switch {
@@ -141,6 +142,7 @@ body {
   border-radius: var(--radius-pill);
   background: var(--surface);
   border: 1px solid var(--border);
+  flex-shrink: 0;
 }
 
 .lang-btn {
@@ -154,6 +156,8 @@ body {
   padding: 4px 10px;
   border-radius: var(--radius-pill);
   cursor: pointer;
+  white-space: nowrap;
+  line-height: 1.2;
   transition: background 0.16s ease, color 0.16s ease;
 }
 
@@ -177,6 +181,8 @@ body {
   color: #6ee7b7;
   font-size: 0.82rem;
   font-weight: 500;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .live-dot {
@@ -602,7 +608,46 @@ body {
 
 @media (max-width: 560px) {
   .page-shell {
-    padding: 18px 16px 36px;
+    padding: 16px 16px 36px;
+  }
+
+  .topbar {
+    gap: 8px;
+    padding-bottom: 18px;
+  }
+
+  .brand {
+    gap: 8px;
+    min-width: 0;
+  }
+
+  .brand-icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .brand-name {
+    font-size: 0.9rem;
+    white-space: nowrap;
+  }
+
+  .brand-domain {
+    display: none;
+  }
+
+  .topbar-right {
+    gap: 6px;
+  }
+
+  .lang-btn {
+    padding: 4px 8px;
+    font-size: 0.74rem;
+  }
+
+  .live-pill {
+    gap: 6px;
+    padding: 5px 10px;
+    font-size: 0.74rem;
   }
 
   .hero {
